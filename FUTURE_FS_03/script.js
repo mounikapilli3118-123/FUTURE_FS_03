@@ -1,0 +1,1 @@
+console.log("Royal Coffee Shop Website Loaded");
